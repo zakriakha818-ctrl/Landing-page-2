@@ -1,0 +1,29 @@
+body{
+    width: 500px;
+    height: 600px;
+    background-image: url(./image.webp);
+    
+}
+h1{
+    color: white;
+
+}
+p{
+    color: white;
+}
+a{
+    text-decoration: none;
+}
+button{
+    font-size: 36px;
+    text-decoration: none;
+}
+button:hover{
+    scale: 1.1;
+    background-color: brown;
+    font-size: 36px;
+    text-decoration: none
+}
+p{
+    borderso;
+}
